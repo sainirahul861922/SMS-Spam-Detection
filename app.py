@@ -11,8 +11,8 @@ nltk.download('stopwords', quiet=True)
 stop_words = set(stopwords.words('english'))
 stemmer = PorterStemmer()
 
-model = joblib.load(r"D:\SMS_Spam_Detection\spam_model.pkl")
-tfidf = joblib.load(r"D:\SMS_Spam_Detection\tfidf_vectorizer.pkl")
+model = joblib.load("spam_model.pkl")
+tfidf = joblib.load("tfidf_vectorizer.pkl")
 
 def clean_text(text):
     text = text.lower()
